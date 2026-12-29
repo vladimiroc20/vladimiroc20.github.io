@@ -2,413 +2,203 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="description" content="Vladimir Ortega Cohen, desarrollador full stack en Cartagena, Colombia. React, TypeScript, Kotlin y Spring Boot.">
     <link rel="icon" type="image/png" href="Perfil.ico">
-    <title>Portfolio 2023</title>
+    <title>Vladimir Ortega Cohen | Desarrollador Full Stack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="Style_port.css">
 </head>
 <body>
-<!-- MENU ENCABEZADO -->
-<div class="contenedor-header">
-    <header>
-        <div class="logo">
-            <h1 class="luz">Portafolio</h1>
-        </div>
-        <nav id="nav">
-            <ul>
-                <li><a href="#inicio" onclick="seleccionar()">INICIO</a></li>
-                <li><a href="#proyectos" onclick="seleccionar()">EXPERIENCIAS</a></li>
-                <li><a href="#educacion" onclick="seleccionar()">EDUCACION</a></li>
-                <li><a href="#referencias" onclick="seleccionar()">REFERENCIAS</a></li>
-                <li><a href="#habilidades" onclick="seleccionar()">HABILIDADES</a></li>
-                <li><a href="#cursos" onclick="seleccionar()">CURSOS</a></li>
-                <li><a href="#contacto" onclick="seleccionar()">CONTACTAME</a></li>   
-            </ul>
-        </nav>
-        <div class="nav-responsive" onclick="mostrarOcultarMenu()">
-            <i class="fa-solid fa-bars"></i>
-        </div>
-    </header>
-</div>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="barra">
+    <a class="barra-nombre" href="#inicio">Vladimir Ortega</a>
+    <nav aria-label="Secciones">
+        <ul>
+            <li><a href="#experiencia">Experiencia</a></li>
+            <li><a href="#stack">Stack</a></li>
+            <li><a href="#formacion">Formación</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="contenido">
 
 <!-- INICIO -->
 <section id="inicio" class="inicio">
-    <div class="contenido-banner">
-        <div class="contenedor-img">
-            <img src="perfil.jpg" alt="20">
+    <div class="inicio-texto">
+        <h1>Vladimir Ortega Cohen</h1>
+        <p class="rol">Desarrollador full stack en Cartagena de Indias</p>
+        <p class="resumen">
+            Hago aplicaciones web completas, de la interfaz a la base de datos,
+            desde hace más de dos años. Hoy trabajo en Avalúo En Línea con React,
+            TypeScript, Kotlin y Spring Boot.
+        </p>
+        <div class="acciones">
+            <a class="boton boton-principal" href="https://wa.me/573014764608?text=Hola%20Vladimir%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20contigo." target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+            <a class="boton" href="https://github.com/vladimiroc20" target="_blank" rel="noopener">Ver mi GitHub</a>
         </div>
-            <h1>Vladimir Ortega Cohen</h1>
-            <h2>Software Developer</h2>
-            <P class="tex__init">
-                Me apasiona crear experiencias de usuario excepcionales. 
-                Mi destreza con HTML, CSS y React.js me permite diseñar interfaces 
-                atractivas y accesibles para todos. Constantemente busco optimizar los 
-                tiempos de respuesta, asegurando experiencias fluidas y rápidas. 
-                Mi enfoque va más allá de la estética; me esfuerzo por hacer que la 
-                tecnología sea inclusiva y eficaz. Estoy ansioso por aprovechar estas 
-                habilidades y contribuir de manera significativa en un nuevo desafío 
-                profesional.
-            </P>
     </div>
-</section>
-<!-- SECCION PORTFOLIO -->
-<section id="proyectos" class="portfolio">
-    <div class="contenido-seccion">
-            <h2>EXPERIENCIA LABORAL</h2>
-        <div class="galeria">
-            <div class="proyecto">
-                <img src="Cotizador.png" alt="">
-                <div class="overlay">
-                    <h3>Cotizador</h3>
-                    <p>
-                        En Health Cars, lideré el desarrollo de un 
-                        cotizador fácil de usar para mejorar la eficiencia en 
-                        las respuestas a nuestros clientes al preguntar por nuestros servicios y sus costos.
-                    </p>
-                </div>
-            </div>
-            <div class="proyecto">
-                <img src="5-etapas-del-proceso-de-desarrollo-de-software.jpg" alt="">
-                <div class="overlay">
-                    <h3>PQRS</h3>
-                    <p>
-                        Implementé un sistema de PQRS para automatizar los procesos y evitar al cliente llamadas tediosas a la hora de presentar un PQRS. 
-                        Logramos reducir los tiempos de respuesta en un 70%, asegurando una atención mas rápida.
-                    </p>
-                </div>
-            </div>
-            <div class="proyecto">
-                <img src="dinamic_pag.png" alt="">
-                <div class="overlay">
-                    <a href="https://healthcarsgroup.com/" class="Ver__pag" target="_blank">
-                        <h3>Health Cars</h3>
-                        <p>
-                            Health Cars cuenta con presencia en varios países, y gracias a ello, 
-                            tomé la iniciativa de desarrollar una página dinámica. Esta plataforma ofrece acceso 
-                            rápido a las páginas específicas de cada país, mejorando la experiencia para cualquier usuario.
-                        </p>
-                    </a>
-                </div>
-            </div>
-        </div>
-</section>
-<section id="proyectos" class="portfolio">
-    <div class="contenido-seccion">
-            <h2>PROYECTOS PERSONALES</h2>
-        <div class="galeria">
-            <div class="proyecto">
-                <img src="GymSport.png" alt="">
-                <div class="overlay">
-                    <h3>GymSport</h3>
-                </div>
-            </div>
-            <div class="proyecto">
-                    <img src="Portafolio.png" alt="">
-                <div class="overlay">
-                    <a href="https://github.com/vladimiroc20/vladimiroc20.github.io" target="_blank" class="Ver__pag">
-                        <h3 class="h3">Portafolio</h3>
-                        <p>
-
-                        </p>
-                    </a>
-                </div>
-            </div>
-            <div class="proyecto">
-                <img src="5-etapas-del-proceso-de-desarrollo-de-software.jpg" alt="" >
-                <div class="overlay">
-                    <a href="" target="_blank" class="Ver__pag">
-                        <h3 class="h3">Free Fire</h3>
-                        <p>
-                            
-                        </p>
-                    </a>
-                </div>
-            </div>
-        </div>
-</section>
-<!-- SECCION CURRICULUM -->
-<section id="educacion" class="curriculum">
-    <div class="contenido-seccion">
-        <h2>EDUCACION</h2>
-    <div class="fila">
-    <div class="col izquierda">
-        <h3>Educación</h3>
-    <div class="item izq">
-        <h4>Tecnologo en Analisis y Desarrollo de Sistemas de Informacion</h4>
-            <span class="casa">SENA</span>
-            <span class="fecha">2021 - 2023</span>
-    </div>
-</section>
-<!-- SECCION SOBRE MI -->
-<section id="referencias" class="sobremi">
-    <div class="contenido-seccion">
-    <div class="fila">
-<!-- datos personales -->
-<div class="col">
-    <h3>Referencias Laborales</h3>
-        <ul>
-            <li>
-                <strong>Nombre</strong>
-                Fabian Andres Garcia Gutierrez
-            </li>
-            <li>
-                <strong>Teléfono</strong>
-                (+57)-302 246 7518
-            </li>
-            <li>
-                <strong>Dirección</strong>
-                cartagena/colombia
-            </li>
-            <li>
-                <strong>Rol</strong>
-                <span>Cordinador De Sistemas</span>
-            </li>
-        </ul>
-</div>
-
-<div class="col">
-    <h3>Referencias Personales</h3>
-        <ul>
-            <li>
-                <strong>Nombre</strong>
-                Rafael Ortega Cohen
-            </li>
-            <li>
-                <strong>Teléfono</strong>
-                (+57)-322 598 6283
-            </li>
-            <li>
-                <strong>Dirección</strong>
-                cartagena/colombia
-            </li>
-            <li>
-                <strong>Rol</strong>
-                <span>Data Engineer</span>
-            </li>
-        </ul>
-</div>
-                
-    
-</section>
-
-<!-- SECCION SKILLS -->
-<section class="skills" id="habilidades">
-    <div class="contenido-seccion">
-        <h2>HABILIDADES TECNICAS</h2>
-        <div class="fila">
-<!-- Technical Skill -->
-            <div class="col">
-                    <div class="skill">
-                        <span>JavaScript</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>40%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span>HTML & CSS</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>70%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span>Node.JS</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>50%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span>Figma</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>50%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span>PostgreSQL</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>50%</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-<!--  Skills -->
-                <div class="col">
-                    <div class="skill">
-                        <span>React.JS</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>40%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span>Windowsform</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>60%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span>ASP.Net</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>50%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span>Bootstrap</span>
-                        <div class="barra-skill">
-                            <div class="progreso">
-                                <span>50%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span>Agile Scrum</span>
-                    <div class="barra-skill">
-                        <div class="progreso">
-                            <span>85%</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <div class="inicio-retrato">
+        <div class="arco">
+            <img src="perfil.jpg" alt="Retrato de Vladimir Ortega Cohen">
         </div>
     </div>
 </section>
 
-<section id="cursos" class="cursos">
-    <div class="contenido-seccion">
-        <h2>CURSOS</h2>
-    <div class="fila">
-    <div class="col izquierda"> 
-    <div class="item izq">
-        <h4>Python, MongoDB, Fast API, Angular y Machine Learning</h4>
-            <span class="casa">SOFTCOMPUTO LTDA EN MARCO DE LA CONVOCATORIA MINCIENCIAS 901-2021</span><br>
-            <span class="fecha">2023</span>
-            <a href="Api_python.pdf" target="_blank"> Ver certificado</a>
-    </div>
-    <div class="item izq">
-        <h4>Microservicios en Java con Spring Boot, PostgreSQL y Flutter</h4>
-            <span class="casa">REAL FIRE EN MARCO DE LA CONVOCATORIA MINCIENCIAS 901-2021</span><br>
-            <span class="fecha">2023</span>
-            <a href="Microservicios.pdf" target="_blank"> Ver certificado</a>
-    </div>
-    <div class="item izq">
-        <h4>Curso Básico de JavaScript</h4>
-            <span class="casa">Platzi</span><br>
-            <span class="fecha">2022</span>
-            <a href="javascript.pdf" target="_blank"> Ver certificado</a>
-            
-    </div>
-    <div class="item izq">
-        <h4>Curso Básico de Python</h4>
-            <span class="casa">Platzi</span><br>
-            <span class="fecha">2022</span>
-            <a href="python.pdf" target="_blank"> Ver certificado</a>
-    </div>
-    <div class="item izq">
-        <h4>Curso Git-GitHub</h4>
-            <span class="casa">Platzi</span><br>
-            <span class="fecha">2023</span>
-            <a href="diploma-git-github.pdf" target="_blank"> Ver certificado</a>
-    </div>
-    <div class="item izq">
-        <h4>Curso Practico De Desarrollo Front-end</h4>
-            <span class="casa">Platzi</span><br>
-            <span class="fecha">2023</span>
-            <a href="diploma-frontend-developer.pdf" target="_blank"> Ver certificado</a>
-    </div>
-    <div class="item izq">
-        <h4>Curso De Introduccion A La Terminal Y Lineas De Comandos</h4>
-            <span class="casa">Platzi</span><br>
-            <span class="fecha">2023</span>
-            <a href="diploma-terminal.pdf" target="_blank"> Ver certificado</a>
-    </div>
-    <div class="item izq">
-        <h4>Curso De Configuracion De Entorno De Desarrollo En Linux</h4>
-            <span class="casa">Platzi</span><br>
-            <span class="fecha">2023</span>
-            <a href="diploma-prework-linux.pdf" target="_blank"> Ver certificado</a>
-    </div>
-    <div class="item izq">
-        <h4>Curso De Configuracion De Entorno De Desarrollo En Macos</h4>
-            <span class="casa">Platzi</span><br>
-            <span class="fecha">2023</span>
-            <a href="diploma-prework-macos.pdf" target="_blank"> Ver certificado</a>
-    </div>
-    <div class="item izq">
-        <h4>Curso De Configuracion De Entorno De Desarrollo En Windows</h4>
-            <span class="casa">Platzi</span><br>
-            <span class="fecha">2023</span>
-            <a href="diploma-configuracion-windows.pdf" target="_blank"> Ver certificado</a>
+<!-- EXPERIENCIA -->
+<section id="experiencia" class="seccion">
+    <h2>Experiencia</h2>
+    <ol class="trayectoria">
+        <li>
+            <p class="cuando">Marzo de 2025 a hoy</p>
+            <div>
+                <h3>Desarrollador full stack, Avalúo En Línea</h3>
+                <p>Desarrollo web de frontend y backend, en remoto.</p>
+                <ul class="etiquetas" aria-label="Tecnologías">
+                    <li>React</li><li>TypeScript</li><li>Kotlin</li><li>Spring Boot</li><li>MySQL</li>
+                </ul>
+            </div>
+        </li>
+        <li>
+            <p class="cuando">Junio de 2023 a enero de 2024</p>
+            <div>
+                <h3>Desarrollador full stack, Health Cars SAS</h3>
+                <p>Herramientas web para la atención al cliente, en Cartagena.</p>
+            </div>
+        </li>
+    </ol>
+
+    <h3 class="subtitulo">Lo que hice en Health Cars</h3>
+    <div class="trabajos">
+        <figure>
+            <img src="Cotizador.png" alt="Pantalla del cotizador de Health Cars" loading="lazy">
+            <figcaption>
+                <strong>Cotizador</strong>
+                El cliente consulta servicios y costos sin esperar a un asesor.
+            </figcaption>
+        </figure>
+        <figure>
+            <p class="numero" aria-hidden="true">70&nbsp;%</p>
+            <figcaption>
+                <strong>Sistema de PQRS</strong>
+                Redujo en un 70&nbsp;% el tiempo de respuesta a peticiones, quejas y reclamos.
+            </figcaption>
+        </figure>
+        <figure>
+            <a href="https://healthcarsgroup.com/" target="_blank" rel="noopener">
+                <img src="dinamic_pag.png" alt="Página de entrada de Health Cars con selector de país" loading="lazy">
+            </a>
+            <figcaption>
+                <strong>Sitio por país</strong>
+                Una entrada única que lleva a la página de cada país donde opera la empresa.
+            </figcaption>
+        </figure>
     </div>
 </section>
 
-<!-- SECCION CONTACTO -->
+<!-- STACK -->
+<section id="stack" class="seccion">
+    <h2>Stack</h2>
+    <dl class="stack">
+        <div>
+            <dt>Frontend</dt>
+            <dd>React, TypeScript, JavaScript, Tailwind CSS, HTML y CSS</dd>
+        </div>
+        <div>
+            <dt>Backend</dt>
+            <dd>Kotlin, Spring Boot, Node.js, API REST</dd>
+        </div>
+        <div>
+            <dt>Bases de datos</dt>
+            <dd>MySQL, PostgreSQL</dd>
+        </div>
+        <div>
+            <dt>Herramientas</dt>
+            <dd>Git, Figma, Scrum</dd>
+        </div>
+    </dl>
+</section>
+
+<!-- FORMACION -->
+<section id="formacion" class="seccion">
+    <h2>Formación</h2>
+    <ul class="estudios">
+        <li>
+            <h3>Tecnólogo en Análisis y Desarrollo de Sistemas de Información</h3>
+            <p>SENA, 2021 a 2023</p>
+        </li>
+        <li>
+            <h3>Estudios universitarios</h3>
+            <p>Universidad de Cartagena</p>
+        </li>
+    </ul>
+
+    <h3 class="subtitulo">Cursos y certificados</h3>
+    <ul class="cursos">
+        <li>
+            <span class="curso">Microservicios en Java con Spring Boot, PostgreSQL y Flutter</span>
+            <span class="origen">Real Fire, convocatoria Minciencias 901-2021, 2023</span>
+            <a href="Microservicios.pdf" target="_blank" rel="noopener">Ver certificado</a>
+        </li>
+        <li>
+            <span class="curso">Python, MongoDB, FastAPI, Angular y Machine Learning</span>
+            <span class="origen">Softcomputo Ltda., convocatoria Minciencias 901-2021, 2023</span>
+            <a href="Api_python.pdf" target="_blank" rel="noopener">Ver certificado</a>
+        </li>
+        <li>
+            <span class="curso">Curso Práctico de Desarrollo Front-end</span>
+            <span class="origen">Platzi, 2023</span>
+            <a href="diploma-frontend-developer.pdf" target="_blank" rel="noopener">Ver certificado</a>
+        </li>
+        <li>
+            <span class="curso">Curso de Git y GitHub</span>
+            <span class="origen">Platzi, 2023</span>
+            <a href="diploma-git-github.pdf" target="_blank" rel="noopener">Ver certificado</a>
+        </li>
+        <li>
+            <span class="curso">Introducción a la Terminal y Línea de Comandos</span>
+            <span class="origen">Platzi, 2023</span>
+            <a href="diploma-terminal.pdf" target="_blank" rel="noopener">Ver certificado</a>
+        </li>
+        <li>
+            <span class="curso">Curso Básico de JavaScript</span>
+            <span class="origen">Platzi, 2022</span>
+            <a href="javascript.pdf" target="_blank" rel="noopener">Ver certificado</a>
+        </li>
+        <li>
+            <span class="curso">Curso Básico de Python</span>
+            <span class="origen">Platzi, 2022</span>
+            <a href="python.pdf" target="_blank" rel="noopener">Ver certificado</a>
+        </li>
+    </ul>
+</section>
+
+<!-- CONTACTO -->
 <section id="contacto" class="contacto">
-    <div class="contenido-seccion">
-            <h2>CONTACTO</h2>
-        <div class="fila">
-<!-- Formulario -->
-<div class="col">
-            <input type="text" placeholder="Tú Nombre">
-            <input type="text" placeholder="Número telefónico">
-            <input type="text" placeholder="Dirección de correo">
-            <input type="text" placeholder="Tema">
-            <textarea name="" id="" cols="30" rows="10" placeholder="Mensaje"></textarea>
-    <button class="bot">
-        Enviar Mensaje<i class="fa-solid fa-paper-plane"></i>
-        <span class="overlay"></span>
-    </button>
-</div>
-<!-- Mapa -->
-            <div class="col">
-                    <img src="ubicacion.png" alt="">
-                <div class="info">
-                    <ul>
-                        <li>
-                            <i class="fa-solid fa-location-dot"></i>
-                            Colombia, Cartagena
-                        </li>
-                        <li>
-                            <i class="fa-solid fa-mobile-screen"></i>
-                            Cell: <BR>(+57)-301 476 4608
-                        </li>
-                        <li>
-                            <i class="fa-solid fa-envelope"></i>
-                            Email:<BR>vladimiroc20@gmail.com
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+    <div class="contacto-texto">
+        <h2>Hablemos</h2>
+        <p>La forma más rápida de encontrarme es por WhatsApp. Respondo desde Cartagena de Indias, Colombia.</p>
+        <a class="boton boton-principal" href="https://wa.me/573014764608?text=Hola%20Vladimir%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20contigo." target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+        <ul class="enlaces">
+            <li><a href="mailto:vladimiroc20@gmail.com">vladimiroc20@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/vladimiroc/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/vladimiroc20" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
     </div>
+    <iframe class="mapa" title="Mapa de Cartagena de Indias" loading="lazy"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-75.60%2C10.36%2C-75.44%2C10.46&amp;layer=mapnik"></iframe>
 </section>
 
-    <!-- footer -->
-    <footer class="pie">
-        <a href="#inicio" class="arriba">
-            <i class="fa-solid fa-angles-up"></i>
-        </a>
-        <div class="redes">
-            <a href="https://www.facebook.com/bladimiroc20" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="https://twitter.com/vlachoortega/media" target="_blank"><i class="fa-brands fa-twitter"></i></a>
-            <a href="https://www.linkedin.com/in/vladimir-ortega-cohen-b02091254/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
-    </footer>
+</main>
 
-    <script src="Skill_resp.js"></script>
+<footer class="pie">
+    <p>Vladimir Ortega Cohen, Cartagena de Indias.</p>
+    <a href="#inicio">Volver arriba</a>
+</footer>
 </body>
 </html>
